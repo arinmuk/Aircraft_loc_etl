@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aircraft model finder</title>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f4;--card:#fff;--ink:#14233b;--soft:#56657c;--line:#cdd5df;--sign:#ffc917;--on:#14233b}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a2b;--card:#18253a;--ink:#e8eef7;--soft:#9fb0c8;--line:#31415c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif}
+header{background:var(--sign);color:var(--on);padding:20px max(16px,calc(50% - 480px)) 0}
+h1{margin:0 0 12px;font-size:2rem;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{border:0;border-radius:6px 6px 0 0;background:none;color:var(--on);padding:10px 16px}
+nav button[aria-current="true"]{background:var(--bg);color:var(--ink)}
+main{max-width:992px;margin:auto;padding:20px 16px}
+button,input{font:inherit;font-weight:600}
+button{cursor:pointer}
+form{display:flex;gap:8px;flex-wrap:wrap}
+input{flex:1;min-width:200px;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.go{padding:10px 20px;border:1px solid var(--line);border-radius:6px;background:var(--ink);color:var(--bg)}
+.go:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #2f80ed;outline-offset:2px}
+#status{color:var(--soft)}
+.wrap{overflow-x:auto;background:var(--card);border-radius:6px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.loc{display:inline-block;background:var(--sign);color:var(--on);font-weight:800;padding:2px 10px;border-radius:4px}
+article{background:var(--card);border-radius:6px;padding:16px;margin-bottom:12px}
+article h2{margin:0 0 8px;font-size:1.8rem;font-weight:800}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0}
+dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.pager{display:flex;gap:8px;margin-top:16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Aircraft model finder</h1>
+  <nav id="menu"></nav>
+</header>
+<main>
+  <form id="form">
+    <input id="term" list="options" autocomplete="off">
+    <datalist id="options"></datalist>
+    <button class="go">Search</button>
+  </form>
+  <p id="status" aria-live="polite"></p>
+  <div id="results"></div>
+  <div class="pager">
+    <button class="go" id="prev" hidden>Previous page</button>
+    <button class="go" id="next" hidden>Next page</button>
+  </div>
+</main>
+<script>
+const MENU = {Airline:"Airline", Registration:"Registration", Aircraft_Model:"Aircraft model", Location:"Location"};
+const COLUMNS = {Airline:"Airline", Aircraft_Model:"Model", Description:"Description", Registration:"Registration", Scale:"Scale", Qty:"Qty", Location:"Location"};
+const LIMIT = 100;
+let field = "Airline", page = 1, term = "", latest = 0;
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+};
+const value = v => v === null || v === undefined || v === "" ? "—" : v;
+const locationSign = v => el("span", value(v), "loc");
+
+async function getJson(url) {
+  const response = await fetch(url);
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error);
+  return data;
+}
+
+async function choose(name) {
+  field = name; term = ""; latest++;
+  $("term").value = "";
+  $("term").placeholder = "Type a " + MENU[name].toLowerCase();
+  $("results").replaceChildren();
+  $("options").replaceChildren();
+  $("prev").hidden = $("next").hidden = true;
+  $("status").textContent = "Enter all or part of a value, then select Search.";
+  for (const b of $("menu").children) b.setAttribute("aria-current", b.dataset.field === name);
+  try {
+    const data = await getJson("/api/values/" + name);
+    if (name === field) $("options").replaceChildren(...data.values.map(v => new Option(v, v)));
+  } catch (e) { /* suggestions are optional */ }
+}
+
+function table(records) {
+  const t = el("table"), head = t.createTHead().insertRow(), body = t.createTBody();
+  Object.values(COLUMNS).forEach(c => head.append(el("th", c)));
+  for (const r of records) {
+    const row = body.insertRow();
+    for (const key in COLUMNS) {
+      const cell = row.insertCell();
+      if (key === "Location") cell.append(locationSign(r[key]));
+      else cell.textContent = value(r[key]);
+    }
+  }
+  const wrap = el("div", undefined, "wrap");
+  wrap.append(t);
+  return [wrap];
+}
+
+function cards(records) {
+  return records.map(r => {
+    const card = el("article"), list = el("dl");
+    card.append(el("h2", value(r.Registration)), locationSign(r.Location), list);
+    for (const [key, v] of Object.entries(r)) {
+      if (["_id", "Registration", "Location"].includes(key)) continue;
+      list.append(el("dt", key.replace("_", " ")), el("dd", value(v)));
+    }
+    return card;
+  });
+}
+
+async function search() {
+  const request = ++latest;
+  $("status").textContent = "Searching…";
+  try {
+    const query = new URLSearchParams({[field]: term, match: "contains", page, limit: LIMIT});
+    const data = await getJson("/api/records?" + query);
+    if (request !== latest) return;
+    $("status").textContent = data.total
+      ? `${data.total} records found in ${data.source} MongoDB. Page ${page} of ${Math.ceil(data.total / LIMIT)}.`
+      : "No records found. Try a shorter search term.";
+    $("results").replaceChildren(...(data.total ? (field === "Registration" ? cards : table)(data.records) : []));
+    $("prev").hidden = $("next").hidden = data.total <= LIMIT;
+    $("prev").disabled = page === 1;
+    $("next").disabled = page * LIMIT >= data.total;
+  } catch (e) {
+    if (request !== latest) return;
+    $("status").textContent = "Search failed: " + e.message + ". Check that the API and MongoDB are running.";
+    $("results").replaceChildren();
+  }
+}
+
+for (const [name, label] of Object.entries(MENU)) {
+  const b = el("button", label);
+  b.type = "button"; b.dataset.field = name;
+  b.onclick = () => choose(name);
+  $("menu").append(b);
+}
+$("form").onsubmit = e => {
+  e.preventDefault();
+  term = $("term").value.trim(); page = 1;
+  if (term) search();
+};
+$("prev").onclick = () => { page--; search(); };
+$("next").onclick = () => { page++; search(); };
+choose(field);
+</script>
+</body>
+</html>
