@@ -1,0 +1,15 @@
+=============================================
+CLOUD MONGODB SYNC REPORT
+  Run time          : 2026-12-23 10:51:20
+  Local records     : 2262
+  Cloud records     : 2262
+  Inserted          : 3
+  Updated           : 1
+  Deleted           : 1
+  Verification      : IN SYNC
+=============================================
+[INSERT] SQW200 ANA B747-400 JA8963 (Reg: JA8963) | Loc: Staircase OPP Wall BOX 2 | Qty: 1
+[INSERT] SQW200 Cathay Pacific B747-400 HongKong trader FD B-LJA (Reg: B-LJA) | Loc: Staircase OPP Wall BOX 2 | Qty: 1
+[INSERT] SQW200 Cathay Pacific B747-400 HongKong trader InterActive B-LJA (Reg: B-LJA) | Loc: Staircase OPP Wall BOX 2 | Qty: 1
+[UPDATE] SQW200 ANA B747-400 JA8963 (Reg: JA8963) | Loc: Staircase OPP Wall BOX 2 | Qty: 2
+[DELETE] SQW200 Cathay Pacific B747-400 B-LJA (Reg: B-LJA) | Loc: Staircase OPP Wall BOX 2 | Qty: 2

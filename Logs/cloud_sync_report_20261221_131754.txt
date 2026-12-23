@@ -1,0 +1,16 @@
+=============================================
+CLOUD MONGODB SYNC REPORT
+  Run time          : 2026-12-21 13:17:54
+  Local records     : 2213
+  Cloud records     : 2213
+  Inserted          : 3
+  Updated           : 0
+  Deleted           : 3
+  Verification      : IN SYNC
+=============================================
+[INSERT] GJ200 FRONTIER A320 NEO N318FR (Reg: N318FR) | Loc: R5S3 | Qty: 1
+[INSERT] Inflight200 Asiana Airlines B 747-48E 1:200 JF-747-4-049 HL7428 (Reg: HL7428) | Loc: R7S2 | Qty: 1
+[INSERT] IF200 FORNTIER A318-100 RABBIT N308FR (Reg: N308FR) | Loc: C2S2B | Qty: 2
+[DELETE] GJ200 FRONTIER A320 NEO N318FR (Reg: N318FR) | Loc: R5S3 | Qty: 1
+[DELETE] INF200 FORNTIER A318-100 RABBIT N308FR (Reg: N308FR) | Loc: C2S2B | Qty: 2
+[DELETE] Inflight200 Asiana Airlines B 747-48E 1:200 JF-747-4-049 HL7428 (Reg: HL7428) | Loc: R7S2 | Qty: 1

@@ -1,0 +1,15 @@
+=============================================
+CLOUD MONGODB SYNC REPORT
+  Run time          : 2026-12-23 10:40:14
+  Local records     : 2258
+  Cloud records     : 2258
+  Inserted          : 4
+  Updated           : 0
+  Deleted           : 1
+  Verification      : IN SYNC
+=============================================
+[INSERT] JCW200 Qantas B747-400 VH-OEJ (Reg: VH-OEJ) | Loc: R12S3 | Qty: 1
+[INSERT] JCW200 Qantas B747-400 VH-OEJ (Reg: VH-OEJ) | Loc: R12S3 | Qty: 3
+[INSERT] JCW200 Qantas B747-400 VH-OJB (Reg: VH-OJB) | Loc: R12S3 | Qty: 1
+[INSERT] JCW200 Qantas B747-400 VH-OJB (Reg: VH-OJB) | Loc: R12S3 | Qty: 2
+[DELETE] JCW200 Qantas B747-400 (Reg: None) | Loc: R12S3 | Qty: 7

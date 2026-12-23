@@ -1,0 +1,13 @@
+=============================================
+MONGODB SYNC REPORT
+  Run time          : 2026-12-23 10:52:46
+  SQL records       : 2263
+  MongoDB records   : 2263
+  Inserted          : 2
+  Updated           : 0
+  Deleted           : 1
+  Verification      : IN SYNC
+=============================================
+[INSERT] SQW200 ANA B747-400 Whale FD JA8963 (Reg: JA8963) | Loc: Staircase OPP Wall BOX 2 | Qty: 1
+[INSERT] SQW200 ANA B747-400 Whale Reg JA8963 (Reg: JA8963) | Loc: Staircase OPP Wall BOX 2 | Qty: 1
+[DELETE] SQW200 ANA B747-400 JA8963 (Reg: JA8963) | Loc: Staircase OPP Wall BOX 2 | Qty: 2

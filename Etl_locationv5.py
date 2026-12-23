@@ -126,8 +126,13 @@ BUSINESS_KEYS = [
     "Location",
     "Source",
 ]
+merged = master_df[master_df.duplicated(BUSINESS_KEYS, keep=False)]
+merged.sort_values(BUSINESS_KEYS).to_csv("rows_to_be_merged.csv", index=False)
+print(master_df[master_df["Location"].isna()].groupby("Source").size())
+
 
 raw_count = len(master_df)
+
 master_df = master_df.groupby(BUSINESS_KEYS, dropna=False, as_index=False).agg(
     {"Qty": "sum", "ModelNumber": "first", "SpecialLivery": "first"}
 )

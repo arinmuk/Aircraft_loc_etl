@@ -1,0 +1,16 @@
+=============================================
+CLOUD MONGODB SYNC REPORT
+  Run time          : 2026-12-22 20:57:53
+  Local records     : 2250
+  Cloud records     : 2250
+  Inserted          : 3
+  Updated           : 0
+  Deleted           : 3
+  Verification      : IN SYNC
+=============================================
+[INSERT] GJ200 SAS B737-800 LN-RGI (Reg: LN-RGI) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] Herpa Lufthansa A340-600 D-AIHZ (Reg: D-AIHZ) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] PCM Models Antonov AN-224 (Reg: None) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] GJ200 SAS 737-800 LN-RGI (Reg: LN-RGI) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] Herpa Lufthansa A340-600 D-AINK (Reg: D-AINK) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] PCM Models Antonov (Reg: None) | Loc: SPL-A-BOX1 | Qty: 1

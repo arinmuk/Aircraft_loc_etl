@@ -1,0 +1,368 @@
+=============================================
+MONGODB SYNC REPORT
+  Run time          : 2026-12-22 21:08:44
+  SQL records       : 2254
+  MongoDB records   : 2254
+  Inserted          : 181
+  Updated           : 0
+  Deleted           : 177
+  Verification      : IN SYNC
+=============================================
+[INSERT] ANAPM ANA B737-700 Golden Bird JA01AN (Reg: JA01AN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] ANAPM ANA B787-9 R2-D2 JA873A (Reg: JA873A) | Loc: SPL-C | Qty: 1
+[INSERT] AV200 Garuda Indonesia B737-800 Visit PK-GMA (Reg: PK-GMA) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] AV200 Pan Am B707-300 Polished N880PA (Reg: N880PA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] BBOX JAL B747-400 Mickey-Disney White JA8908 (Reg: JA8908) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] BCW200 EVA Air B777-300ER  B-16725 (Reg: B-16725) | Loc: SPL-D | Qty: 1
+[INSERT] DARON120 USAAF P61 Black Widow Lady in the dark (Reg: None) | Loc: SPL-A-BOX3 | Qty: 1
+[INSERT] GJ200 Aerologic B777 Interactive; Cargo D-AALD (Reg: D-AALD) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Air China B747-400 Cargo Interactive B-18716 (Reg: B-18716) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] GJ200 American Airlines B737-800  N916NN (Reg: N916NN) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 American Airlines B787-800  N800AN (Reg: N800AN) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 American Airlines CRJ700  N505AE (Reg: N505AE) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 American Airlines CRJ700  N538EA (Reg: N538EA) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 British Airways B747-400 BOAC; Flpdn; 100y G-BYGC (Reg: G-BYGC) | Loc: SPL-D | Qty: 2
+[INSERT] GJ200 Continental CV580 Red Meat Ball N73105 (Reg: N73105) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 Delta B727-200 Ron Allen - Interim N544DA (Reg: N544DA) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 Delta B757-200 Ron Allen - Interim N604DL (Reg: N604DL) | Loc: SPL-B-Box3 | Qty: 4
+[INSERT] GJ200 Delta B767-400 Breast Cancer N845MH (Reg: N845MH) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Delta B767-400 Breast Cancer Pink N845MH (Reg: N845MH) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Delta B767-400 Breast Cancer Pink; Flpdn N845MH (Reg: N845MH) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Delta B767-400 Breast Cancer; Flpdn N845MH (Reg: N845MH) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 DHL B777F Interactive N774CK (Reg: N774CK) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Emirates B777-9  A6-EZA (Reg: A6-EZA) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] GJ200 EVA Air B777 Cargo; Interactive B-16781 (Reg: B-16781) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Fedex B777 Interactive N888FD (Reg: N888FD) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 KLM B777-200ER  PH-BQC (Reg: PH-BQC) | Loc: SPL-B | Qty: 1
+[INSERT] GJ200 KLM B777-300ER  PH-BVA (Reg: PH-BVA) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] GJ200 KLM B787-10 100 yrs PH-BKA (Reg: PH-BKA) | Loc: SPL-B | Qty: 1
+[INSERT] GJ200 KLM MD11 100 yr PH-KCK (Reg: PH-KCK) | Loc: SPL-B | Qty: 1
+[INSERT] GJ200 Lufthansa B747-800 New Col D-ABYC (Reg: D-ABYC) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] GJ200 Lufthansa B777-200 Cargo D-ALFA (Reg: D-ALFA) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Pan Am B727-200 Billboard N4734 (Reg: N4734) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 Pan Am B747SP  N532PA (Reg: N532PA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 Qantas B787-900  VH-ZNK (Reg: VH-ZNK) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Qantas B787-900 Flpdn VH-ZNK (Reg: VH-ZNK) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Qantas Link F100  VH-NHY (Reg: VH-NHY) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 Qatar Airways A350-900  A7-ALB (Reg: A7-ALB) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Qatar Airways B777 World Cup A7-BEB (Reg: A7-BEB) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Royal Air Force A321  G-XATW (Reg: G-XATW) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 SAS B737-800 70 year LN-RGI (Reg: LN-RGI) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 SkyWest EMB120  N560SW (Reg: N560SW) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 Southwest B737-700 Maryland One N214WN (Reg: N214WN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 Southwest B737-700 Mustard N736SA (Reg: N736SA) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 Southwest B737-800 Canyon Blue N252WN (Reg: N252WN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 Southwest B737-800 Canyon Blue N8301J (Reg: N8301J) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 Southwest B737-800 NC Blue N8653A (Reg: N8653A) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] GJ200 TWA B717-200 American Cols. N426TW (Reg: N426TW) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] GJ200 United B737-700  N21723 (Reg: N21723) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 United B737-900ER Eco-Skies N75432 (Reg: N75432) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 United B787-10  N12010 (Reg: N12010) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] GJ200 United B787-10  N78791 (Reg: N78791) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] GJ200 United Express Dash 8  N361PH (Reg: N361PH) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 USAF B747 Command Post 40787 (Reg: 40787) | Loc: SPL-D | Qty: 1
+[INSERT] GJ200 Varig MD11  PP-VOQ (Reg: PP-VOQ) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Virgin Atlantic B747-400  G-VXLG (Reg: G-VXLG) | Loc: SPL-C | Qty: 1
+[INSERT] GJ200 Virgin Australia F100  VH-FNI (Reg: VH-FNI) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] GJ200 Ward Air B747-200  C-GXRD (Reg: C-GXRD) | Loc: SPL-D | Qty: 1
+[INSERT] HB72 IAF Mig29B BAAZ KB715 (Reg: KB715) | Loc: SPL-A-BOX3 | Qty: 2
+[INSERT] Herpa Lufthansa A340-600 Bayern USA D-AIHZ (Reg: D-AIHZ) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] Hogan EVA B777-300ER Star Alliance B-16701 (Reg: B-16701) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] Hogan JAL B777-200  JA8984 (Reg: JA8984) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] Hogan Southwest B737-300 Mustard N301SW (Reg: N301SW) | Loc: SPL-B-Box2 | Qty: 2
+[INSERT] Hogan Southwest B737-300 Triple Crown N647SW (Reg: N647SW) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] Hogan Southwest B737-700 Maryland One N214WN (Reg: N214WN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] Hogan Southwest B737-700 NBA N224WN (Reg: N224WN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] Hogan Southwest B737-700 New Mexico N781WN (Reg: N781WN) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] IF200 Air Gabon B747-200  F-ODJG (Reg: F-ODJG) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 AIR INDIA B747-200  VT-EBE (Reg: VT-EBE) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Air India B747-400  VT-EVA (Reg: VT-EVA) | Loc: SPL-D | Qty: 1
+[INSERT] IF200 AIR INDIA B777-200  VT-AIL (Reg: VT-AIL) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 Air New Zealand B777-300ER White ZK-OKU (Reg: ZK-OKU) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Alitalia A330-200 New Col. EI-DIP (Reg: EI-DIP) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Alitalia B747-200 Old Col I-DEML (Reg: I-DEML) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 American Airlines B737-800 Astrojet N905NN (Reg: N905NN) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 American Airlines B747-100 Chrome N9666 (Reg: N9666) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 American Airlines B787-8  N801AC (Reg: N801AC) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 Avianca B707-300 Polished HK-1402 (Reg: HK-1402) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] IF200 Boeing B747-400ER House Col N747ER (Reg: N747ER) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 British Airways B747 100 yrs Negus G-CIVB (Reg: G-CIVB) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 British Airways B777-200 Landor G-ZZZA (Reg: G-ZZZA) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 British Airways DC10 Landor G-MUPL (Reg: G-MUPL) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 British Airways DC10 World's Biggest Airline G-NIUK (Reg: G-NIUK) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 British Midland B707-300  G-BMAZ (Reg: G-BMAZ) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] IF200 Cathay Pacific B747-300  B-HOL (Reg: B-HOL) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Continental B747-200 Micronesia N14024 (Reg: N14024) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Continental B747-200 Red Meat Ball N603PE (Reg: N603PE) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Continental B757-300  N57857 (Reg: N57857) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Continental B757-300ER  N57857 (Reg: N57857) | Loc: SPL-A-FROW3 | Qty: 2
+[INSERT] IF200 Eastern DC10 Chrome N391EA (Reg: N391EA) | Loc: SPL-A-FROW3 | Qty: 2
+[INSERT] IF200 Hawaiian L1011  EI-BTN (Reg: EI-BTN) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 Iberia B747-200  EC-DLG (Reg: EC-DLG) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Iceland Air B767-300  TF-ISN (Reg: TF-ISN) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 Iraqi Air B747SP  YI-ALM (Reg: YI-ALM) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 Jade Cargo B747-400 Cargo B-2422 (Reg: B-2422) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Jet Airways B777-300ER  VT-JEM (Reg: VT-JEM) | Loc: SPL-D | Qty: 1
+[INSERT] IF200 KLM B747-200  PH-BUH (Reg: PH-BUH) | Loc: SPL-B | Qty: 1
+[INSERT] IF200 KLM B747-400  PH-BFA (Reg: PH-BFA) | Loc: SPL-B | Qty: 1
+[INSERT] IF200 KLM B747-400 100 yrs PH-BFT (Reg: PH-BFT) | Loc: SPL-B | Qty: 2
+[INSERT] IF200 KLM B747-400 World is a click Away PH-BFV (Reg: PH-BFV) | Loc: SPL-D | Qty: 1
+[INSERT] IF200 KLM B787-9 100 yr PH-BHN (Reg: PH-BHN) | Loc: SPL-B | Qty: 1
+[INSERT] IF200 Korean Air B777-300ER 50 yrs HL8008 (Reg: HL8008) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Korean Air DC10-30  HL7328 (Reg: HL7328) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Lufthansa B747-400 New Col D-ABVM (Reg: D-ABVM) | Loc: SPL-D | Qty: 1
+[INSERT] IF200 Northwest Orient B747-400 Polished B-744-NW-18 (Reg: B-744-NW-18) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Olympic B747-200  SX-OAB (Reg: SX-OAB) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Pan Am B707-300  N767PA (Reg: N767PA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am B737-200 Billboard - Sample N64AF (Reg: N64AF) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am B747-100 Cargo N658PA (Reg: N658PA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am B747-100 Clipper Pride of Seas N733PA (Reg: N733PA) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Pan Am B747-100 Young America N733PA (Reg: N733PA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am DC10-30  N80NA (Reg: N80NA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am DC10-30  N82NA (Reg: N82NA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pan Am DC10-30  N83NA (Reg: N83NA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Pratt & Whitney B747SP  G-GTFF (Reg: G-GTFF) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 Qantas B707-300 Christmas VH-EAB (Reg: VH-EAB) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] IF200 Qantas B747SP  VH-EAA (Reg: VH-EAA) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] IF200 Republic of South Korea B747 Govt Transport 10001 (Reg: 10001) | Loc: SPL-D | Qty: 1
+[INSERT] IF200 Singapore Airlines B747-400  9V-SPQ (Reg: 9V-SPQ) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Singapore Airlines B747-400 50th Ann 9V-SMZ (Reg: 9V-SMZ) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Singapore Airlines B747-400 Megatop 9V-SMJ (Reg: 9V-SMJ) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 TWA 747SP Boston Express N58201 (Reg: N58201) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 TWA L1011 Globe N31031 (Reg: N31031) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] IF200 United B737-200 Saul Bass N994UA (Reg: N994UA) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] IF200 USAF B747 YAL-1A LASER (Reg: None) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 UTA B747-300  F-GETA (Reg: F-GETA) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 V Australia B777-300ER  VH-VPE (Reg: VH-VPE) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 V Australia B777-300ER Australia flag VH-VPD (Reg: VH-VPD) | Loc: SPL-C | Qty: 1
+[INSERT] IF200 Varig B747-200  PP-VNB (Reg: PP-VNB) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] IF200 Varig B747-300 Airline logos on PP-VNJ (Reg: PP-VNJ) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] IF200 Varig DC10-30 USA 94 PP-VMD (Reg: PP-VMD) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] IF200 Zambia Airways DC10  N3016Z (Reg: N3016Z) | Loc: SPL-C | Qty: 1
+[INSERT] JCW200 Aeroflot B777-300ER  VP-BGB (Reg: VP-BGB) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JCW200 Air France B747-400 Cargo F-GIUA (Reg: F-GIUA) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] JCW200 Air France B747-400 France 98 Wcup F/pdn F-GEXA (Reg: F-GEXA) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] JCW200 Air New Zealand A320 LOTR ZK-OJA (Reg: ZK-OJA) | Loc: SPL-B-Box3 | Qty: 1
+[INSERT] JCW200 Airport Gates   LH2090 (Reg: LH2090) | Loc: SPL-A-BOX1 | Qty: 3
+[INSERT] JCW200 Alitalia B777-300ER New Cols EI-WLA (Reg: EI-WLA) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JCW200 American Airlines B777-200ER Susan Komen N757AN (Reg: N757AN) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] JCW200 ANA A380-800 Blue - Honu JA381A (Reg: JA381A) | Loc: SPL-A-BOX3 | Qty: 1
+[INSERT] JCW200 ANA A380-800 Green Honu JA382A (Reg: JA382A) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JCW200 ANA B747-400 Pokemon Yellow JA8957 (Reg: JA8957) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 ANA B787-900 Star Wars R2-D2 JA873A (Reg: JA873A) | Loc: SPL-C | Qty: 2
+[INSERT] JCW200 Boeing B747-400LCF Dreamlifter N747BC (Reg: N747BC) | Loc: SPL-D | Qty: 1
+[INSERT] JCW200 Boeing B747-800 Sunrise (Reg: None) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JCW200 Boeing B787-10 House Col N528ZC (Reg: N528ZC) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 Britannia B757-200  G-BYAC (Reg: G-BYAC) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] JCW200 Cathay Dragon A321  D-AVZF (Reg: D-AVZF) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] JCW200 Dragonair B747-300 Cargo B-KAC (Reg: B-KAC) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 Etihad B777-300ER F1 A6-ETA (Reg: A6-ETA) | Loc: SPL-D | Qty: 1
+[INSERT] JCW200 FedEx B737-800 West Atlantic G-NPTD (Reg: G-NPTD) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] JCW200 HiFly A380-800 Coral Reef 9H-MIP (Reg: 9H-MIP) | Loc: SPL-A-BOX3 | Qty: 2
+[INSERT] JCW200 JAL B747-400 Disney-Sea Blue JA8912 (Reg: JA8912) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] JCW200 JAL B747-400 Dream Exp-Pink JA8904 (Reg: JA8904) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 KLM B777-300ER SkyTeam PH-BVD (Reg: PH-BVD) | Loc: SPL-B | Qty: 1
+[INSERT] JCW200 Korean Air B747-8 Children HL7630 (Reg: HL7630) | Loc: SPL-C | Qty: 1
+[INSERT] JCW200 Qantas B737-800 Boxing Kangaroo ZK-ZQF (Reg: ZK-ZQF) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 Qantas B737-800 Frequent flyer VH-VZD (Reg: VH-VZD) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] JCW200 Singapore Airlines B787-10 1000th Dreamliner 9V-SCP (Reg: 9V-SCP) | Loc: SPL-D | Qty: 1
+[INSERT] JCW200 United B747-400 Battleship N178UA (Reg: N178UA) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JCW200 United B747-400 Friendship; Flpdn N118UA (Reg: N118UA) | Loc: SPL-D | Qty: 1
+[INSERT] JCW200 United B747-400 Tulip Cols N104UA (Reg: N104UA) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] JCW200 Varig B747-400  PP-VPI (Reg: PP-VPI) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] JetX KLM B747-400 City of Atlanta PH-BFA (Reg: PH-BFA) | Loc: SPL-B | Qty: 1
+[INSERT] JFOX Air France B747-300  F-GETB (Reg: F-GETB) | Loc: SPL-D | Qty: 1
+[INSERT] JFOX JAL B747-200 Chrome Super Logistics JA8180 (Reg: JA8180) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JFOX Korean Air B747  HL7463 (Reg: HL7463) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JFOX Korean Air B747-400  HL7465 (Reg: HL7465) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] JFOX Northwest B747 3 Speed Service Cargo N644NW (Reg: N644NW) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] JFOX200 Malaysia B747-400 Visit Malaysia 94 9M-MHL (Reg: 9M-MHL) | Loc: SPL-A-BROW-4 | Qty: 1
+[INSERT] PHX200 Air New Zealand B777-300ER Hobbit ZK-OKO (Reg: ZK-OKO) | Loc: SPL-A-MROW | Qty: 1
+[INSERT] PHX200 Boeing B787-8 Dreamliner Col. N787BX (Reg: N787BX) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] PHX200 Virgin Atlantic A340-600 Thank you G-VNAP (Reg: G-VNAP) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] SkyMarks Alitalia B777-200 Old Cols I-DISA (Reg: I-DISA) | Loc: SPL-A-BOX2 | Qty: 1
+[INSERT] SkyMarks Virgin Atlantic A380 Grey (Reg: None) | Loc: SPL-A-BOX1 | Qty: 1
+[INSERT] SQW200 KLM MD11 F/pdn Amy Johnson PH-KCA (Reg: PH-KCA) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] SQW200 Lufthansa A350-900 100 yrs D-AIXL (Reg: D-AIXL) | Loc: SPL-A-FROW3 | Qty: 2
+[INSERT] SQW200 Lufthansa B747-800 Siegerflieger D-ABYK (Reg: D-ABYK) | Loc: SPL-A-FROW3 | Qty: 1
+[INSERT] SQW200 South African B747-300 Ndizani Flpdn. ZS-SAJ (Reg: ZS-SAJ) | Loc: SPL-D | Qty: 1
+[INSERT] WM200 Cathay L188  VR-HFO (Reg: VR-HFO) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] WM200 Eastern L188  N5522 (Reg: N5522) | Loc: SPL-B-Box2 | Qty: 1
+[INSERT] WM200 Northwest Orient B727-200  N288US (Reg: N288US) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] ANAPM ANA B737-700 JA01AN (Reg: JA01AN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] ANAPM ANA B787-9 JA873A (Reg: JA873A) | Loc: SPL-C | Qty: 1
+[DELETE] AV200 Garuda Indonesia B737-800 PK-GMA (Reg: PK-GMA) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] AV200 Pan Am B707-300 N880PA (Reg: N880PA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] BBOX JAL B747-400 JA8908 (Reg: JA8908) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] BCW200 EVA Air B777-300ER B-16725 (Reg: B-16725) | Loc: SPL-D | Qty: 1
+[DELETE] DARON120 USAAF P61 (Reg: None) | Loc: SPL-A-BOX3 | Qty: 1
+[DELETE] GJ200 Aerologic B777 D-AALD (Reg: D-AALD) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 Air China B747-400 B-18716 (Reg: B-18716) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] GJ200 American Airlines B737-800 N916NN (Reg: N916NN) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 American Airlines B787-800 N800AN (Reg: N800AN) | Loc: SPL-C | Qty: 1
+[DELETE] GJ200 American Airlines CRJ700 N505AE (Reg: N505AE) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 American Airlines CRJ700 N538EA (Reg: N538EA) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 British Airways B747-400 G-BYGC (Reg: G-BYGC) | Loc: SPL-D | Qty: 2
+[DELETE] GJ200 Continental CV580 N73105 (Reg: N73105) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] GJ200 Delta B727-200 N544DA (Reg: N544DA) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 Delta B757-200 N604DL (Reg: N604DL) | Loc: SPL-B-Box3 | Qty: 4
+[DELETE] GJ200 Delta B767-400 N845MH (Reg: N845MH) | Loc: SPL-D | Qty: 4
+[DELETE] GJ200 DHL B777F N774CK (Reg: N774CK) | Loc: SPL-C | Qty: 1
+[DELETE] GJ200 Emirates B777-9 A6-EZA (Reg: A6-EZA) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] GJ200 EVA Air B777 B-16781 (Reg: B-16781) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 Fedex B777 N888FD (Reg: N888FD) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 KLM B777-200ER PH-BQC (Reg: PH-BQC) | Loc: SPL-B | Qty: 1
+[DELETE] GJ200 KLM B777-300ER PH-BVA (Reg: PH-BVA) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] GJ200 KLM B787-10 PH-BKA (Reg: PH-BKA) | Loc: SPL-B | Qty: 1
+[DELETE] GJ200 KLM MD11 PH-KCK (Reg: PH-KCK) | Loc: SPL-B | Qty: 1
+[DELETE] GJ200 Lufthansa B747-800 D-ABYC (Reg: D-ABYC) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] GJ200 Lufthansa B777-200 D-ALFA (Reg: D-ALFA) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 Pan Am B727-200 N4734 (Reg: N4734) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] GJ200 Pan Am B747SP N532PA (Reg: N532PA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] GJ200 Qantas B787-900 VH-ZNK (Reg: VH-ZNK) | Loc: SPL-C | Qty: 2
+[DELETE] GJ200 Qantas Link F100 VH-NHY (Reg: VH-NHY) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] GJ200 Qatar Airways A350-900 A7-ALB (Reg: A7-ALB) | Loc: SPL-C | Qty: 1
+[DELETE] GJ200 Qatar Airways B777 A7-BEB (Reg: A7-BEB) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 Royal Air Force A321 G-XATW (Reg: G-XATW) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 SkyWest EMB120 N560SW (Reg: N560SW) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 Southwest B737-700 N214WN (Reg: N214WN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 Southwest B737-700 N736SA (Reg: N736SA) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 Southwest B737-800 N252WN (Reg: N252WN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 Southwest B737-800 N8301J (Reg: N8301J) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 Southwest B737-800 N8653A (Reg: N8653A) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 TWA B717-200 N426TW (Reg: N426TW) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] GJ200 United B737-700 N21723 (Reg: N21723) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 United B737-900ER N75432 (Reg: N75432) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 United B787-10 N12010 (Reg: N12010) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] GJ200 United B787-10 N78791 (Reg: N78791) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] GJ200 United Express Dash 8 N361PH (Reg: N361PH) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 USAF B747 40787 (Reg: 40787) | Loc: SPL-D | Qty: 1
+[DELETE] GJ200 Varig MD11 PP-VOQ (Reg: PP-VOQ) | Loc: SPL-C | Qty: 1
+[DELETE] GJ200 Virgin Atlantic B747-400 G-VXLG (Reg: G-VXLG) | Loc: SPL-C | Qty: 1
+[DELETE] GJ200 Virgin Australia F100 VH-FNI (Reg: VH-FNI) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] GJ200 Ward Air B747-200 C-GXRD (Reg: C-GXRD) | Loc: SPL-D | Qty: 1
+[DELETE] HB72 IAF Mig29B KB715 (Reg: KB715) | Loc: SPL-A-BOX3 | Qty: 2
+[DELETE] Hogan EVA B777-300ER B-16701 (Reg: B-16701) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] Hogan JAL B777-200 JA8984 (Reg: JA8984) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] Hogan Southwest B737-300 N301SW (Reg: N301SW) | Loc: SPL-B-Box2 | Qty: 2
+[DELETE] Hogan Southwest B737-300 N647SW (Reg: N647SW) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] Hogan Southwest B737-700 N214WN (Reg: N214WN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] Hogan Southwest B737-700 N224WN (Reg: N224WN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] Hogan Southwest B737-700 N781WN (Reg: N781WN) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] IF200 Air Gabon B747-200 F-ODJG (Reg: F-ODJG) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 AIR INDIA B747-200 VT-EBE (Reg: VT-EBE) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Air India B747-400 VT-EVA (Reg: VT-EVA) | Loc: SPL-D | Qty: 1
+[DELETE] IF200 AIR INDIA B777-200 VT-AIL (Reg: VT-AIL) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 Air New Zealand B777-300ER ZK-OKU (Reg: ZK-OKU) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Alitalia A330-200 EI-DIP (Reg: EI-DIP) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Alitalia B747-200 I-DEML (Reg: I-DEML) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 American Airlines B737-800 N905NN (Reg: N905NN) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 American Airlines B747-100 N9666 (Reg: N9666) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 American Airlines B787-8 N801AC (Reg: N801AC) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 Avianca B707-300 HK-1402 (Reg: HK-1402) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] IF200 Boeing B747-400ER N747ER (Reg: N747ER) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 British Airways B747 G-CIVB (Reg: G-CIVB) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 British Airways B777-200 G-ZZZA (Reg: G-ZZZA) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 British Airways DC10 G-MUPL (Reg: G-MUPL) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 British Airways DC10 G-NIUK (Reg: G-NIUK) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 British Midland B707-300 G-BMAZ (Reg: G-BMAZ) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] IF200 Cathay Pacific B747-300 B-HOL (Reg: B-HOL) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Continental B747-200 N14024 (Reg: N14024) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Continental B747-200 N603PE (Reg: N603PE) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Continental B757-300 N57857 (Reg: N57857) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Continental B757-300ER N57857 (Reg: N57857) | Loc: SPL-A-FROW3 | Qty: 2
+[DELETE] IF200 Eastern DC10 N391EA (Reg: N391EA) | Loc: SPL-A-FROW3 | Qty: 2
+[DELETE] IF200 Hawaiian L1011 EI-BTN (Reg: EI-BTN) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 Iberia B747-200 EC-DLG (Reg: EC-DLG) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Iceland Air B767-300 TF-ISN (Reg: TF-ISN) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 Iraqi Air B747SP YI-ALM (Reg: YI-ALM) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 Jade Cargo B747-400 B-2422 (Reg: B-2422) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Jet Airways B777-300ER VT-JEM (Reg: VT-JEM) | Loc: SPL-D | Qty: 1
+[DELETE] IF200 KLM B747-200 PH-BUH (Reg: PH-BUH) | Loc: SPL-B | Qty: 1
+[DELETE] IF200 KLM B747-400 PH-BFA (Reg: PH-BFA) | Loc: SPL-B | Qty: 1
+[DELETE] IF200 KLM B747-400 PH-BFT (Reg: PH-BFT) | Loc: SPL-B | Qty: 2
+[DELETE] IF200 KLM B747-400 PH-BFV (Reg: PH-BFV) | Loc: SPL-D | Qty: 1
+[DELETE] IF200 KLM B787-9 PH-BHN (Reg: PH-BHN) | Loc: SPL-B | Qty: 1
+[DELETE] IF200 Korean Air B777-300ER HL8008 (Reg: HL8008) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Korean Air DC10-30 HL7328 (Reg: HL7328) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Lufthansa B747-400 D-ABVM (Reg: D-ABVM) | Loc: SPL-D | Qty: 1
+[DELETE] IF200 Northwest Orient B747-400 B-744-NW-18 (Reg: B-744-NW-18) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Olympic B747-200 SX-OAB (Reg: SX-OAB) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Pan Am B707-300 N767PA (Reg: N767PA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am B737-200 N64AF (Reg: N64AF) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am B747-100 (Reg: None) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am B747-100 N658PA (Reg: N658PA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am B747-100 N733PA (Reg: N733PA) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Pan Am DC10-30 N80NA (Reg: N80NA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am DC10-30 N82NA (Reg: N82NA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pan Am DC10-30 N83NA (Reg: N83NA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Pratt & Whitney B747SP G-GTFF (Reg: G-GTFF) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 Qantas B707-300 VH-EAB (Reg: VH-EAB) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] IF200 Qantas B747SP VH-EAA (Reg: VH-EAA) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] IF200 Republic of South Korea B747 10001 (Reg: 10001) | Loc: SPL-D | Qty: 1
+[DELETE] IF200 Singapore Airlines B747-400 9V-SMJ (Reg: 9V-SMJ) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Singapore Airlines B747-400 9V-SMZ (Reg: 9V-SMZ) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Singapore Airlines B747-400 9V-SPQ (Reg: 9V-SPQ) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 TWA 747SP N58201 (Reg: N58201) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 TWA L1011 N31031 (Reg: N31031) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] IF200 United B737-200 N994UA (Reg: N994UA) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] IF200 USAF B747 (Reg: None) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 UTA B747-300 F-GETA (Reg: F-GETA) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 V Australia B777-300ER VH-VPD (Reg: VH-VPD) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 V Australia B777-300ER VH-VPE (Reg: VH-VPE) | Loc: SPL-C | Qty: 1
+[DELETE] IF200 Varig B747-200 PP-VNB (Reg: PP-VNB) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] IF200 Varig B747-300 PP-VNJ (Reg: PP-VNJ) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] IF200 Varig DC10-30 PP-VMD (Reg: PP-VMD) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] IF200 Zambia Airways DC10 N3016Z (Reg: N3016Z) | Loc: SPL-C | Qty: 1
+[DELETE] JCW200 Aeroflot B777-300ER VP-BGB (Reg: VP-BGB) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JCW200 Air France B747-400 F-GEXA (Reg: F-GEXA) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] JCW200 Air France B747-400 F-GIUA (Reg: F-GIUA) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] JCW200 Air New Zealand A320 ZK-OJA (Reg: ZK-OJA) | Loc: SPL-B-Box3 | Qty: 1
+[DELETE] JCW200 Airport Gates  LH2090 (Reg: LH2090) | Loc: SPL-A-BOX1 | Qty: 3
+[DELETE] JCW200 Alitalia B777-300ER EI-WLA (Reg: EI-WLA) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JCW200 American Airlines B777-200ER N757AN (Reg: N757AN) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] JCW200 ANA A380-800 JA381A (Reg: JA381A) | Loc: SPL-A-BOX3 | Qty: 1
+[DELETE] JCW200 ANA A380-800 JA382A (Reg: JA382A) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JCW200 ANA B747-400 JA8957 (Reg: JA8957) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 ANA B787-900 JA873A (Reg: JA873A) | Loc: SPL-C | Qty: 2
+[DELETE] JCW200 Boeing B747-400LCF N747BC (Reg: N747BC) | Loc: SPL-D | Qty: 1
+[DELETE] JCW200 Boeing B747-800 (Reg: None) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JCW200 Boeing B787-10 N528ZC (Reg: N528ZC) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 Britannia B757-200 G-BYAC (Reg: G-BYAC) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] JCW200 Cathay Dragon A321 D-AVZF (Reg: D-AVZF) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] JCW200 Dragonair B747-300 B-KAC (Reg: B-KAC) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 Etihad B777-300ER A6-ETA (Reg: A6-ETA) | Loc: SPL-D | Qty: 1
+[DELETE] JCW200 FedEx B737-800 G-NPTD (Reg: G-NPTD) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] JCW200 HiFly A380-800 9H-MIP (Reg: 9H-MIP) | Loc: SPL-A-BOX3 | Qty: 2
+[DELETE] JCW200 JAL B747-400 JA8904 (Reg: JA8904) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 JAL B747-400 JA8912 (Reg: JA8912) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] JCW200 KLM B777-300ER PH-BVD (Reg: PH-BVD) | Loc: SPL-B | Qty: 1
+[DELETE] JCW200 Korean Air B747-8 HL7630 (Reg: HL7630) | Loc: SPL-C | Qty: 1
+[DELETE] JCW200 Qantas B737-800 VH-VZD (Reg: VH-VZD) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 Qantas B737-800 ZK-ZQF (Reg: ZK-ZQF) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] JCW200 Singapore Airlines B787-10 9V-SCP (Reg: 9V-SCP) | Loc: SPL-D | Qty: 1
+[DELETE] JCW200 United B747-400 N104UA (Reg: N104UA) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] JCW200 United B747-400 N118UA (Reg: N118UA) | Loc: SPL-D | Qty: 1
+[DELETE] JCW200 United B747-400 N178UA (Reg: N178UA) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JCW200 Varig B747-400 PP-VPI (Reg: PP-VPI) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] JetX KLM B747-400 PH-BFA (Reg: PH-BFA) | Loc: SPL-B | Qty: 1
+[DELETE] JFOX Air France B747-300 F-GETB (Reg: F-GETB) | Loc: SPL-D | Qty: 1
+[DELETE] JFOX JAL B747-200 JA8180 (Reg: JA8180) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JFOX Korean Air B747 HL7463 (Reg: HL7463) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JFOX Korean Air B747-400 HL7465 (Reg: HL7465) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] JFOX Northwest B747 N644NW (Reg: N644NW) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] JFOX200 Malaysia B747-400 9M-MHL (Reg: 9M-MHL) | Loc: SPL-A-BROW-4 | Qty: 1
+[DELETE] PHX200 Air New Zealand B777-300ER ZK-OKO (Reg: ZK-OKO) | Loc: SPL-A-MROW | Qty: 1
+[DELETE] PHX200 Boeing B787-8 N787BX (Reg: N787BX) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] PHX200 Virgin Atlantic A340-600 G-VNAP (Reg: G-VNAP) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] SkyMarks Alitalia B777-200 I-DISA (Reg: I-DISA) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] SkyMarks Virgin Atlantic A380 (Reg: None) | Loc: SPL-A-BOX1 | Qty: 1
+[DELETE] SQW200 KLM MD11 PH-KCA (Reg: PH-KCA) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] SQW200 Lufthansa A350-900 D-AIXL (Reg: D-AIXL) | Loc: SPL-A-FROW3 | Qty: 2
+[DELETE] SQW200 Lufthansa B747-800 D-ABYK (Reg: D-ABYK) | Loc: SPL-A-FROW3 | Qty: 1
+[DELETE] SQW200 South African B747-300 ZS-SAJ (Reg: ZS-SAJ) | Loc: SPL-D | Qty: 1
+[DELETE] WM200 Cathay L188 VR-HFO (Reg: VR-HFO) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] WM200 Eastern L188 N5522 (Reg: N5522) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] WM200 Northwest Orient B727-200 N288US (Reg: N288US) | Loc: SPL-B-Box2 | Qty: 1
+[DELETE] GJ200 SAS B737-800 LN-RGI (Reg: LN-RGI) | Loc: SPL-A-BOX2 | Qty: 1
+[DELETE] Herpa Lufthansa A340-600 D-AIHZ (Reg: D-AIHZ) | Loc: SPL-A-MROW | Qty: 1
