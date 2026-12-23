@@ -1,0 +1,12 @@
+=============================================
+MONGODB SYNC REPORT
+  Run time          : 2026-12-23 13:31:11
+  SQL records       : 2262
+  MongoDB records   : 2262
+  Inserted          : 0
+  Updated           : 1
+  Deleted           : 1
+  Verification      : IN SYNC
+=============================================
+[UPDATE] GJ200 KLM B737-900 PH-BXP (Reg: PH-BXP) | Loc: R10S1 | Qty: 3 | Changed: Qty: 1 -> 3
+[DELETE] GJ200 KLM B737-900 FD PH-BXP (Reg: PH-BXP) | Loc: R10S1 | Qty: 2
